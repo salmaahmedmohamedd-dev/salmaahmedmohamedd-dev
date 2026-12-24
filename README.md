@@ -45,19 +45,23 @@ I'm also interested in agentic AI, and in the guardrails that keep it safe to ru
 
 ## Technical stack
 
+<p align="center">
 <img src="assets/stack-languages.svg" width="410" alt="Programming languages: Python, C, C++, Java, JavaScript, SQL">
 <img src="assets/stack-devops.svg" width="410" alt="DevOps and infrastructure: Linux, Docker, Docker Compose, Ansible, GitHub Actions">
 <img src="assets/stack-cloud.svg" width="410" alt="Cloud and automation: Bash, and AWS Lambda, S3, SNS and SQS on a local emulator">
 <img src="assets/stack-backend.svg" width="410" alt="Backend development: Node.js, Express, FastAPI, PostgreSQL, MongoDB">
 <img src="assets/stack-agents.svg" width="410" alt="Agentic AI and guardrails: LangGraph, LangChain, Ollama, guardrails">
 <img src="assets/stack-tools.svg" width="410" alt="Tools and platforms: Git, GitHub, VS Code, Figma, Vercel">
+</p>
 
 <sub>* AWS services used through a local emulator, not a live AWS account.</sub>
 
 ## GitHub activity
 
+<p align="center">
 <img src="assets/stats-activity.svg" width="410" alt="Contributions in the last year, with one bar per week">
 <img src="assets/stats-languages.svg" width="410" alt="Languages in my public repositories by code size">
+</p>
 
 ## Currently exploring
 
