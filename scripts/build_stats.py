@@ -10,7 +10,8 @@ import urllib.request
 from draw import *
 
 USER = os.environ.get('PROFILE_USER', 'salmaahmedmohamedd-dev')
-SKIP = {'Rental-Manager'}  # team repository: most of its code belongs to teammates
+# Left out of the languages chart: the team project, and this repository, whose scripts only draw the profile.
+SKIP = {'Rental-Manager', USER}
 DATA = ROOT / 'data' / 'stats.json'
 QUERY = '''query($u:String!){user(login:$u){
  contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}
