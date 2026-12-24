@@ -8,9 +8,13 @@ I'm also interested in agentic AI, and in the guardrails that keep it safe to ru
 
 <a href="mailto:salmaahmedmohamedd@gmail.com"><img src="assets/button-email.svg" height="44" alt="Email"></a>
 <a href="https://www.linkedin.com/in/salma-ahmed-620997264"><img src="assets/button-linkedin.svg" height="44" alt="LinkedIn"></a>
-<!-- Once the portfolio is online, put its address below and remove these comment marks.
-<a href="https://YOUR-PORTFOLIO-ADDRESS"><img src="assets/button-portfolio.svg" height="44" alt="Portfolio"></a>
--->
+<a href="https://salma-ahmed-seven.vercel.app/"><img src="assets/button-portfolio.svg" height="44" alt="Portfolio"></a>
+
+## Try it in the browser
+
+My [portfolio](https://salma-ahmed-seven.vercel.app/) runs small versions of three projects. This one sends a tool call through the same checks as guardedagent.
+
+<a href="https://salma-ahmed-seven.vercel.app/"><img src="assets/portfolio-preview.gif" width="100%" alt="Moving preview: a safe calculation passes five checks, then a request to delete a file is refused at the third"></a>
 
 ## Selected work
 
